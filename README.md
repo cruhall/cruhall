@@ -23,8 +23,8 @@ Both are prototypes on synthetic data. Their READMEs say what works, what doesn'
 
 #### Toolkit
 
-**Strongest:** Python, SQL, pandas, FastAPI, pytest
-**Also:** TypeScript/JavaScript, React, Tailwind, Docker, Git
+**Strongest:** Python, SQL, pandas, FastAPI, pytest<br>
+**Also:** TypeScript/JavaScript, React, Tailwind, Docker, Git<br>
 **Interested in:** optimisation, energy systems, quantitative finance, AI that shows its working
 
 📍 Newcastle-under-Lyme, UK · open to London and the US
