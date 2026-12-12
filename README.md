@@ -18,7 +18,7 @@ GridPilot and RedFlag are prototypes on synthetic data. Their READMEs say what w
 
 - **GivAILabs** · Python and SQL data work · Feb 2026 – present
 - **Different Class Solutions** · web development · Jun – Jul 2026
-- **GivEducation** (GivEnergy's education arm) · work experience · Jun 2025 – Feb 2026
+- **GivEducation** (GivEnergy's education arm) · work experience · May 2025 – Feb 2026
 - **Etoria** · Jul 2024 – present · co-founder of a non-profit for A-level maths students from under-served backgrounds; I ran its summer school on my own
 - **Maths tutor** · GCSE and A-level, self-employed since Nov 2025
 
