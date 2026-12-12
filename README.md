@@ -10,8 +10,9 @@ Sixth-form student in Staffordshire (Maths, Further Maths and Computer Science).
 |---|---|---|
 | [**GridPilot**](https://github.com/cruhall/gridpilot) | Decision support for running a fleet of home batteries. A linear programme schedules each battery against half-hourly prices. Faults are ranked by £/day lost. An AI copilot answers questions from tool calls, never guesses. | Python · SciPy (HiGHS) · FastAPI · Claude API |
 | [**RedFlag**](https://github.com/cruhall/redflag) | A second opinion on dating-app chats: flags sextortion and scam scripts, shows the exact messages behind the verdict, and strips personal details before any AI call. Evaluated on a held-out set of reworded chats. | Python · FastAPI · Claude API · pytest |
+| [**Premium Fade**](https://github.com/cruhall/premium-fade) | Team project (AI + Finance): would a resale-risk model have warned a new-build buyer? Runs end to end in Colab in about two minutes. | Python · Jupyter · pandas |
 
-Both are prototypes on synthetic data. Their READMEs say what works, what doesn't yet, and why.
+GridPilot and RedFlag are prototypes on synthetic data. Their READMEs say what works, what doesn't yet, and why.
 
 #### Experience
 
